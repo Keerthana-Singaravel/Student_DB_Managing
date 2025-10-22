@@ -1,0 +1,318 @@
+body {
+  max-width: auto;
+  max-height: 1200px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg,#fbffe5,#eb817d);
+  margin: 0;
+  padding: 0;
+  color: #333;
+  display:flex;
+  flex-direction: column;
+}
+
+.con{
+  margin-left:20px;
+  padding:10px;
+  margin-top: 5px;
+  width:auto;
+  height:auto;
+}
+
+h1 {
+  background: linear-gradient(90deg ,black,purple,deeppink,purple,black);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  padding: 5px;
+  font-size: 37px;
+  margin: 0;
+  border-bottom: 4px solid black;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.menu{
+  margin-top:20px;
+  text-align: center;
+}
+
+h2{
+  background: linear-gradient(180deg ,black,#189ab4,deepskyblue,#189ab4,black);
+  /* background: linear-gradient(90deg,black,deepskyblue,black); */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  padding: 10px;
+  font-size: 30px;
+  margin: 0;
+  border-bottom: 4px solid black;
+}
+form {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  padding: 20px;
+  margin-left: 0px;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align:center;
+}
+
+form label {
+  font-weight: bold;
+  color: #444;
+  display: inline-block;
+  width: 120px;
+  /* margin-left:30px; */
+}
+
+form input {
+  width: calc(100% - 140px);
+  padding: 8px;
+  font-size: 14px;
+  margin: 5px 0;
+  border: 1px solid #bbb;
+  color:black;
+  background-color:rgb(230, 225, 225);
+  border-radius: 5px;
+  outline: none;
+  transition: border 0.3s ease-in-out;
+}
+
+form input:focus {
+  border: 1px solid #1976d2;
+  color:black;
+}
+
+
+button {
+  background:linear-gradient(120deg,pink,purple);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease-in-out;
+  border:2px solid purple;
+  margin-left: 20px;
+}
+
+button:hover {
+  background: linear-gradient(120deg,#0e86d4,#efebe0);
+  border:2px solid deepskyblue;
+  color:black;
+  transform: scale(1.05);
+}
+
+button[type="button"] {
+  background: pink;
+}
+
+button[type="button"]:hover {
+  background: lightskyblue;
+}
+
+
+table {
+  width: 90%;
+  margin: 15px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+table th {
+  background: linear-gradient(120deg,#8ce8f1,#cb70c4);
+  color: black;
+  padding: 10px;
+  cursor: pointer;
+}
+
+table td {
+  padding: 5px;
+  border-bottom: 1px solid #ddd;
+  text-align: center;
+}
+
+table tr:nth-child(even) {
+  background: rgb(247, 197, 247);
+}
+
+table tr:hover {
+  background:rgb(208, 236, 246);
+}
+
+
+input[type="text"],
+select {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid black;
+  border-radius: 6px;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border: 1px solid #1976d2;
+}
+
+
+
+
+
+.welcome-card {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.welcome-card h2 {
+  color: black;
+}
+.welcome-card p {
+  color: black;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+.stat-card {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  border-radius: 10px;
+  padding: 15px 25px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  min-width: 150px;
+}
+.stat-card h3 {
+  margin: 5px 0;
+  color: deeppink;
+}
+
+
+/* UpdateById.css */
+
+/* Container for the form */
+.update-container {
+  max-width: 500px;
+  margin: 0px auto;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Arial', sans-serif;
+}
+
+.fetch-section{
+  margin-top:10px;
+  padding:10px;
+  margin-left:10px;
+}
+
+.edit-section{
+  padding:20px;
+  margin-left:15px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+.update-container .form-group {
+  margin-bottom: 10px;
+}
+
+.update-container label {
+  display: block;
+  font-weight: 600;
+  color:black;
+  font-size: 16px;
+}
+
+
+.edit-section input {
+  width: 70%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+
+}
+
+.update-container input:focus {
+  border-color: #4caf50;
+  outline: none;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+
+.update-container .error-text {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+
+.update-container .btn:hover {
+  background-color: #45a049;
+}
+
+
+.update-container .-section {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+}
+
+.fetch-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.edit-section input {
+  width: 70%;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+ .edit-section button {
+  width: auto;
+  display: inline-block;
+  padding: 10px 15px;
+  font-size: 14px;
+}
+
+.update-container .edit-section ul {
+  margin-top: 15px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.update-container .edit-section ul li {
+  padding: 8px 10px;
+  background-color: #fff;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 6px;
+}
